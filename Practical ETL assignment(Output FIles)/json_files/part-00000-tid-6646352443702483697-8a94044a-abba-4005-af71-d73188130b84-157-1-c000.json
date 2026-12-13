@@ -1,0 +1,3 @@
+{"customer_id":"1003","customer_name":"Arun","age":"abc","salary":"35000.00","joining_date":"2025-03-10","is_active":"false","city":"Delhi"}
+{"customer_id":"1004","customer_name":"Sneha","age":"30","salary":"invalid","joining_date":"2025-04-12","is_active":"true","city":"Bangalore"}
+{"customer_id":"1008","customer_name":"Vijay","age":"32","salary":"75000.00","joining_date":"invalid","is_active":"true","city":"Mumbai"}

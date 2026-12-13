@@ -1,0 +1,11 @@
+customer_id,customer_name,age,salary,joining_date,is_active,city
+1001,Rahul,25,45000.50,2025-01-15,true,Bangalore
+1002,Priya,28,65000.75,2025-02-20,true,Mumbai
+1003,Arun,abc,35000.00,2025-03-10,false,Delhi
+1004,Sneha,30,invalid,2025-04-12,true,Bangalore
+1005,Kiran,24,40000.25,2025-05-18,false,Mumbai
+1006,Ravi,,30000.00,2025-06-20,true,Delhi
+1007,Anjali,27,55000.00,2026-01-10,true,Bangalore
+1008,Vijay,32,75000.00,invalid,true,Mumbai
+1009,Divya,29,60000.00,2026-02-15,false,Delhi
+1010,Manoj,26,42000.00,2026-03-12,true,Bangalore
